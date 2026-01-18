@@ -1,11 +1,245 @@
----
+--- 
 import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
 ---
-
 <Layout>
-	<Welcome />
+  <!-- Navbar -->
+  <nav class="navbar is-light is-fixed-top" role="navigation" aria-label="main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item" href="#hero">
+        Vyoma Youth Society
+      </a>
+      <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarMenu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </a>
+    </div>
+
+    <div id="navbarMenu" class="navbar-menu">
+      <div class="navbar-end">
+        <a class="navbar-item" href="#about">About</a>
+        <a class="navbar-item" href="#programs">Programs</a>
+        <a class="navbar-item" href="#publications">Publications</a>
+        <a class="navbar-item" href="#how-we-work">How We Work</a>
+        <a class="navbar-item" href="#code-of-conduct">Code of Conduct</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero is-light is-fullheight-with-navbar">
+    <div class="hero-body">
+      <div class="container has-text-centered">
+        <h1 class="title is-1">Vyoma Youth Society</h1>
+
+        <p class="subtitle is-4">
+          A youth-led, community-driven digital society focused on awareness, learning, and thoughtful exploration.
+        </p>
+
+        <p class="subtitle is-5">
+          We explore how harm, fear, misinformation, and digital risks form — and how awareness can prevent them.
+        </p>
+
+        <p class="subtitle is-6 has-text-grey">
+          <strong>Awareness Cancels Harm</strong>
+        </p>
+
+        <p class="is-size-6 has-text-grey">
+          <em>
+            We are a non-commercial youth collective, not a registered organization.
+          </em>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="title is-2 has-text-centered">About Vyoma Youth Society</h2>
+      <div class="content has-text-centered">
+        <p>
+          Vyoma Youth Society was formed with a simple belief:
+          <strong>youth deserve clarity, not noise</strong>.
+        </p>
+
+        <p>
+          Vyoma functions as a space where young people practice thoughtful investigation and responsible awareness.
+        </p>
+
+        <p>
+          Many contributors at Vyoma identify as <strong>Awareness Investigators</strong> —
+          youth who study how fear, harm, misinformation, and manipulation arise,
+          and translate that understanding into calm, ethical public awareness.
+        </p>
+
+        <h3 class="title is-4">Our Focus Areas</h3>
+        <ul>
+          <li>Critical thinking</li>
+          <li>Digital and social awareness</li>
+          <li>Psychological and environmental understanding</li>
+          <li>Youth expression and reflection</li>
+        </ul>
+
+        <h3 class="title is-4">Our Values</h3>
+        <ul>
+          <li>Awareness before reaction</li>
+          <li>Ethics over shortcuts</li>
+          <li>Learning before authority</li>
+          <li>Community over competition</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="section has-background-light">
+    <div class="container">
+      <h2 class="title is-2 has-text-centered">Our Programs</h2>
+      <div class="columns is-multiline">
+
+        <!-- Vyoma Labs -->
+        <div class="column is-one-third">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">Vyoma Labs</p>
+              <p class="content">
+                A space for youth-led exploration, notes, experiments, and inquiry.
+                Focused on learning, reflection, and responsible documentation.
+                <br><strong>Educational • Experimental • Non-commercial</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- VSAP -->
+        <div class="column is-one-third">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">VSAP</p>
+              <p class="content">
+                Vyoma Security Awareness Program helps youth understand digital risks,
+                scams, privacy issues, and manipulation — ethically and responsibly.
+                <br><strong>Awareness-first • Ethical • Educational</strong>
+              </p>
+              <a href="https://vyomasecurity.vercel.app/" target="_blank">Visit VSAP</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- VPS -->
+        <div class="column is-one-third">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">VPS</p>
+              <p class="content">
+                Vyoma Paranormal Society explores why situations feel paranormal
+                using psychology, environment, physics, and culture —
+                teaching fear literacy and calm response.
+                <br><strong>Scientific • Psychological • Grounded</strong>
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications Section -->
+  <section id="publications" class="section">
+    <div class="container">
+      <h2 class="title is-2 has-text-centered">Publications</h2>
+      <div class="columns is-multiline">
+        <div class="column is-one-third">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">Vyoma Youth Magazine</p>
+              <p class="content">
+                Essays, reflections, and long-form writing by youth
+                on awareness, society, fear, technology, and creativity.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="column is-one-third">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">Vyoma Youth Times</p>
+              <p class="content">
+                A periodic youth bulletin documenting activities,
+                insights, and awareness highlights from the society.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="column is-one-third">
+          <div class="card">
+            <div class="card-content">
+              <p class="title is-4">Creative Section</p>
+              <p class="content">
+                Poetry, art, and creative expression
+                as tools for reflection and understanding.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How We Work Section -->
+  <section id="how-we-work" class="section has-background-light">
+    <div class="container">
+      <h2 class="title is-2 has-text-centered">How We Work</h2>
+      <div class="content has-text-centered">
+        <ul>
+          <li>Open participation</li>
+          <li>Youth-led and volunteer-driven</li>
+          <li>No monetization</li>
+          <li>No authority hierarchy</li>
+          <li>Ethical review before publishing</li>
+        </ul>
+        <p>
+          Vyoma prioritizes responsibility, safety, and clarity over speed or attention.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Code of Conduct Section -->
+  <section id="code-of-conduct" class="section">
+    <div class="container">
+      <h2 class="title is-2 has-text-centered">Code of Conduct</h2>
+      <div class="content has-text-centered">
+        <ul>
+          <li>Respect everyone</li>
+          <li>No harassment or intimidation</li>
+          <li>No illegal or harmful guidance</li>
+          <li>No glorification of fear or wrongdoing</li>
+        </ul>
+        <p>
+          Vyoma exists to reduce harm through understanding.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Navbar Burger Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const burgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+      burgers.forEach(el => {
+        el.addEventListener('click', () => {
+          const target = document.getElementById(el.dataset.target);
+          el.classList.toggle('is-active');
+          target.classList.toggle('is-active');
+        });
+      });
+    });
+  </script>
+
 </Layout>
